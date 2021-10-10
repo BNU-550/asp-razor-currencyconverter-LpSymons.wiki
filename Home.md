@@ -13,8 +13,8 @@ is entered.
 (https://github.com/BNU-550/asp-razor-currencyconverter-LpSymons/blob/master/Pages/Index.cshtml)  
 (https://github.com/BNU-550/asp-razor-currencyconverter-LpSymons/blob/master/Pages/Index.cshtml.cs)
 ##ScreenShots
-<img src ="https://github.com/BNU-550/asp-razor-currencyconverter-LpSymons/blob/master/ScreenShots/App01%20Email%20Screenshot.png"
-<img src ="https://github.com/BNU-550/asp-razor-currencyconverter-LpSymons/blob/master/ScreenShots/App01%20Email%20Screenshot%202.png"
+<img src ="https://github.com/BNU-550/asp-razor-currencyconverter-LpSymons/blob/master/ScreenShots/App01%20Email%20Screenshot.png"/>
+<img src ="https://github.com/BNU-550/asp-razor-currencyconverter-LpSymons/blob/master/ScreenShots/App01%20Email%20Screenshot%202.png"/>
 
 ## Task 2 (4 marks)
 
