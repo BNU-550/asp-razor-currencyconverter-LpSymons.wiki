@@ -47,7 +47,7 @@ Server-Side Code is executed on a server, this provides connectivity to database
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
 
-A database would be able to sort, filter, search and present information based on the request from the user. This also allows data access to authorized users.
+A database would be able to sort, filter, search and present information based on the request from the Web application and user. This also allows data access to authorized users.
 
 
 ## Question 5 (4 marks)
