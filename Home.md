@@ -12,8 +12,10 @@ is entered.
 ##Links to Code
 (https://github.com/BNU-550/asp-razor-currencyconverter-LpSymons/blob/master/Pages/Index.cshtml)  
 (https://github.com/BNU-550/asp-razor-currencyconverter-LpSymons/blob/master/Pages/Index.cshtml.cs)
-##ScreenShots
+
+##ScreenShot 1
 <img src ="https://github.com/BNU-550/asp-razor-currencyconverter-LpSymons/blob/master/ScreenShots/App01%20Email%20Screenshot.png"/>
+##ScreenShot 2
 <img src ="https://github.com/BNU-550/asp-razor-currencyconverter-LpSymons/blob/master/ScreenShots/App01%20Email%20Screenshot%202.png"/>
 
 ## Task 2 (4 marks)
