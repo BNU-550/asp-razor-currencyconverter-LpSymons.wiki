@@ -2,7 +2,7 @@
 Logbook 1 (Unit 2)
 
 
-## Task 1 (4 marks)
+### Task 1 (4 marks)
 
 Create a simple Razor Pages script which lets a user enter their name and email address into input fields, press a button, and then a message which displays their name should appear. See Unit 2 slides for the relevant walkthrough. 
 
@@ -19,13 +19,21 @@ is entered.
 ##ScreenShot 2
 <img src ="https://github.com/BNU-550/asp-razor-currencyconverter-LpSymons/blob/master/ScreenShots/App01%20Email%20Screenshot%202.png"/>
 
-## Task 2 (4 marks)
+### Task 2 (4 marks)
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+##Code Link
+(https://github.com/BNU-550/asp-razor-currencyconverter-LpSymons/blob/master/Pages/CurrencyConverter.cshtml
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+##Code Link
+(https://github.com/BNU-550/asp-razor-currencyconverter-LpSymons/blob/master/Pages/CurrencyConverter.cshtml.cs)
+
+##ScreenShot 1 
+<img src="https://github.com/BNU-550/asp-razor-currencyconverter-LpSymons/blob/master/ScreenShots/App01%20Converter%201.png"/>
+
+##ScreenShot 2
+<img src="https://github.com/BNU-550/asp-razor-currencyconverter-LpSymons/blob/master/ScreenShots/App%2001%20Converter%202.png"/>
 
 ## Question 3 (2 markS)
 
