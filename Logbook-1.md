@@ -59,6 +59,7 @@ Major difference in Web forms compared to Razor is that Razor is multi-platform 
 Disadvantages of Web Forms is each control has a view state which is a hidden control on the webform that remembers the controls state and executes the control events on the server-side, this is a major hit on performance in some cases. The concept is server driven which does not align very well with today's paradigm, where developers want to perform much of their code on the client side. (Okta, 2016)
 
 Due to the lightweight framework of Razor and the modular advantage and being easy to learn to use. Compared to Web forms Razor pages maintain a strict separation between the markup and page model. This lack of separation in Web forms made unit testing difficult and in many violated the separation of concerns principle. (Jrob5756, 2020)
+
 References
 Jrob5756, 2020. Comparing ASP.NET Core Razor Pages with MVC. [Online] 
 Available at: https://espressocoder.com/2020/09/01/comparing-asp-net-core-razor-pages-with-mvc/
