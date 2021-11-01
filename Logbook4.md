@@ -32,7 +32,7 @@ Explain why it would not be advantageous to build your own user registration and
 }
 ```
 
-[INSERT ANSWER HERE]
+It is a C# laugnaue element, Details can be created with a nullable integer as well as a normal integer value. This simply allows the flexibility of details to contain nothing or Null.
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
