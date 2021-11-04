@@ -16,7 +16,9 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+##Code Link
+(https://github.com/BNU-550/asp-razor-movies-LpSymons/tree/main/ASP-Razor-Movies)
+
 ##ScreenShot 1
 <img src ="https://github.com/BNU-550/asp-razor-movies-LpSymons/blob/master2/Screenshots/Home.png"/>
 ##ScreenShot 2
