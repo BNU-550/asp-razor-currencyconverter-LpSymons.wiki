@@ -43,8 +43,15 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+##Code Link
+(https://github.com/BNU-550/asp-mvc-movies-LpSymons/tree/master)
+
+##ScreenShot 1
+<img src ="https://github.com/BNU-550/asp-mvc-movies-LpSymons/blob/master/Screenshots/Home.png"/>
+##ScreenShot 2
+<img src ="https://github.com/BNU-550/asp-mvc-movies-LpSymons/blob/master/Screenshots/MovieList.png"/>
+##ScreenShot 2
+<img src ="https://github.com/BNU-550/asp-mvc-movies-LpSymons/blob/master/Screenshots/createmovie.png"/>
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
