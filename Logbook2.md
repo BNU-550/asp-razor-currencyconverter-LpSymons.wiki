@@ -151,10 +151,12 @@ If you already had a database created before the project or hosted somewhere els
 2. Model First - 
 The Model first approach will start with you creating a model in an.edmx file by using the (EF) graphical designer. The (EF) designer can generate Data definition language statements from the finished model and create the database.
 
+The Model First approach is similar to the Database first approach in the way that you use the edmx file and the visual interface to then create the entities and relationships of your data. But you don't load your database into the file you actually create the database from the framework designer which will then generate the SQL to create the database.
+
 3. Code First - 
 With the code first approach, you can code your own classes and properties that correspond to tables and columns. If you let the code first create the database you can code first migrations to automate the process of deploying the database to production. 
 
-Code First is  effective because your Database schema is fully based on the code you produce and based on your models
+Code First is effective because your Database schema is fully based on the code you produce and based on your models. You focus on the domain of your application and start creating classes for your domain entities rather than design the database first, then create the classes which match your database design. This allows for fast development and you have full control of the entities. So basically when you develop your project your modelling workflow targets a database that doesn't exist and by specifying exactly what you want in your models for your database design then code first will create it based on your code. Another benefit of the code first is that you are in control of the code so you don't end up with auto generated code making it cleaner, it's also easier as you don't have to maintain a edmx model.
 
 ## Question 7 (2 mark): 
 
