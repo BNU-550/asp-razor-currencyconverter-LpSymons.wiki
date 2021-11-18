@@ -107,8 +107,26 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+##Code Link
+(https://github.com/BNU-550/asp-mvc-contoso-LpSymons/tree/master)
+
+##ScreenShot 1
+<img src ="https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/home.png"/>
+
+##ScreenShot 2
+<img src ="https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/student%20details.png"/>
+
+##ScreenShot 3
+<img src ="https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/students.png"/>
+
+##ScreenShot 4
+<img src ="https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/database.png"/>
+
+##ScreenShot 5
+<img src ="https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/controller.png"/>
+
+##ScreenShot 6
+<img src ="https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/create.png"/>
 
 ## Question 5 (1 mark)
 
