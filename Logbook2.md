@@ -69,8 +69,22 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+##Code Link
+(https://github.com/BNU-550/asp-razor-contoso-LpSymons/tree/master)
+
+##ScreenShot 1
+<img src ="https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/master/ASP-RAZORCONTOSO/Screenshots/home.png"/>
+##ScreenShot 2
+<img src ="https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/master/ASP-RAZORCONTOSO/Screenshots/students.png"/>
+##ScreenShot 3
+<img src ="https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/master/ASP-RAZORCONTOSO/Screenshots/edity.png"/>
+##ScreenShot 4
+<img src ="https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/master/ASP-RAZORCONTOSO/Screenshots/details.png"/>
+##ScreenShot 5
+<img src ="https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/master/ASP-RAZORCONTOSO/Screenshots/database.png"/>
+##ScreenShot 6
+<img src ="https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/master/ASP-RAZORCONTOSO/Screenshots/detailsc%23.png"/>
+
 
 ## Task 4 MVC Contoso (10 marks)
 
