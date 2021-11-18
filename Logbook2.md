@@ -143,7 +143,7 @@ Research the following concepts and explain in your own words what they are and 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-*1. Database First -
+1. Database First -
 The entity framework designer will automatically generate a data model that will consist of classes and properties that correspond to the existing database, this will be generated from an already existing database and produce objects like tables and columns.
 
 If you already had a database created before the project or hosted somewhere else, you could use the database first approach to generate models based on the database. With the edmx file, this gives you a graphical representation of the database so you can see your entities and edit and add code items from this view it's a nice way to visually see the database and how the data is being stored.
@@ -162,4 +162,4 @@ Code First is effective because your Database schema is fully based on the code 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[INSERT ANSWER HERE]
+We have been creating the models and defining the database by coding our classes to then create our database. This approach is the Code First approach.
