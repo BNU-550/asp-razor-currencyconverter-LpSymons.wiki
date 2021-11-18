@@ -132,7 +132,7 @@ Screenshot your code and working UI where appropriate
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-[INSERT ANSWER HERE]
+Using the Entity Framework (EF) will produce auto-generated code for you and reduce development time compared to Direct Database Querying.
 
 ## Question 6 (6 marks)
 
@@ -143,7 +143,18 @@ Research the following concepts and explain in your own words what they are and 
 
 (Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
 
-[INSERT ANSWER HERE]
+*1. Database First -
+The entity framework designer will automatically generate a data model that will consist of classes and properties that correspond to the existing database, this will be generated from an already existing database and produce objects like tables and columns.
+
+If you already had a database created before the project or hosted somewhere else, you could use the database first approach to generate models based on the database. With the edmx file, this gives you a graphical representation of the database so you can see your entities and edit and add code items from this view it's a nice way to visually see the database and how the data is being stored.
+
+2. Model First - 
+The Model first approach will start with you creating a model in an.edmx file by using the (EF) graphical designer. The (EF) designer can generate Data definition language statements from the finished model and create the database.
+
+3. Code First - 
+With the code first approach, you can code your own classes and properties that correspond to tables and columns. If you let the code first create the database you can code first migrations to automate the process of deploying the database to production. 
+
+Code First is  effective because your Database schema is fully based on the code you produce and based on your models
 
 ## Question 7 (2 mark): 
 
