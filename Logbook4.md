@@ -8,7 +8,7 @@
 5. What is a pull request
 6. What is an Issue
 
-
+a)
 1. Git is a version control system that lets you manage and keep track of your source code history, Git basically takes a picture of what all your files look like at that moment and stores a reference to that snapshot, if files have not changed, Git doesn’t store the file again, just a link to the previous identical file it has already stored.
 
 2. The git commit command captures a snapshot of the projects currently staged changes. Committed snapshots can be thought of as safe versions of a project. Git will never change them unless you explicitly ask it to. Once git has been commanded to commit it will ask for a commit message to identify that particular commit which will be shown next to that particular commit for reference.
