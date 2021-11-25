@@ -13,7 +13,10 @@ ASP.NET Scaffolding is a code generation framework for ASP.NET web applications.
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
+[MVC Code Link](https://github.com/BNU-550/asp-mvc-contoso-LpSymons)
+
+![MVC Screenshot](https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/StudentModules.png "Logo Title Text 1") 
+
 
 ## Task 3 (4 marks) Overposting
 
