@@ -25,6 +25,8 @@ their enrolled course details on the one page/view
 
 Explain what over posting is and how to protect against it.
 
+Overposting is also known as a mass assignment it is an attack that is used on websites that use model-binding. It is used to set values on the server that a developer did not expect to be set. This is a very well known attack. It is used by sending data that was not expected and then the data can modify the state of the server. It occurs during the model binding phase of Razor Pages request. You can protect from this type of attack by adding extra attributes like [Bind], [BindNever] or [ModelMetadataType] to convince the model binder to ignore the field. You could also separate the input and output models so when the view is rendered the input model would only contain the Name property for example so isn't vulnerable to over posting.
+
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
 Complete all the steps outlined on the ASP.NET Contoso tutorial third step here: (you can choose MVC or Razor Pages)
@@ -36,4 +38,3 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
