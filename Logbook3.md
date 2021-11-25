@@ -19,7 +19,7 @@ their enrolled course details on the one page/view
 
 [Razor Code Link](https://github.com/BNU-550/asp-razor-contoso-LpSymons/tree/master)
 
-![Razor Screenshot](https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/master/ASP-RAZORCONTOSO/Screenshots/StudentModules.png"Logo Title Text 1") 
+![Razor Screenshot](https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/master/ASP-RAZORCONTOSO/Screenshots/StudentModules.png "Logo Title Text 2") 
 
 ## Task 3 (4 marks) Overposting
 
