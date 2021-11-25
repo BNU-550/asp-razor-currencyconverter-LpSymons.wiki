@@ -40,9 +40,9 @@ Provide evidence for the following in the form of screenshots:
 
 ## Sorting Students
  
-## Date Sort
+# Date Sort
 ![Sorting](https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/SortDate.png "Logo Title Text 3") 
 ![Sorting](https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/SortDate2.png "Logo Title Text 4") 
-## Name Sort
+# Name Sort
 ![Sorting](https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/SortName.png "Logo Title Text 5") 
 ![Sorting](https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/Sortname2.png "Logo Title Text 6") 
