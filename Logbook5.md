@@ -29,3 +29,6 @@ Complex data model:
 ![Database Migration](https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/DatabaseUpdates/ASP-RAZORCONTOSO/Screenshots/DataMigrations.png)
 ## Remove Ensure Created
 ![Database Ensure Created](https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/DatabaseUpdates/ASP-RAZORCONTOSO/Screenshots/DataMigrations.png)
+## Data Annotations
+![Data Annotations](https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/DatabaseUpdates/ASP-RAZORCONTOSO/Screenshots/Regex.png)
+![Data Annotations](https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/DatabaseUpdates/ASP-RAZORCONTOSO/Screenshots/ModelRegex.png)
