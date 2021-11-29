@@ -37,8 +37,8 @@ Complex data model:
 ![Data Annotations](https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/DatabaseUpdates/ASP-RAZORCONTOSO/Screenshots/ModelRegex.png)
 
 ## Times not Visable 
-![Data Annotations](https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/DatabaseUpdates/ASP-RAZORCONTOSO/Screenshots/DateStudent2.png)
 ![Data Annotations](https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/DatabaseUpdates/ASP-RAZORCONTOSO/Screenshots/DateStudent.png)
+![Data Annotations](https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/DatabaseUpdates/ASP-RAZORCONTOSO/Screenshots/DateStudent2.png)
 
 ## Client Side Validation
 ![Data Annotations](https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/DatabaseUpdates/ASP-RAZORCONTOSO/Screenshots/Client%20Side%20Validation.png)
