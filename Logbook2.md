@@ -16,14 +16,14 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-##Code Link
+## Code Link
 (https://github.com/BNU-550/asp-razor-movies-LpSymons/tree/main/ASP-Razor-Movies)
 
-##ScreenShot 1
+## ScreenShot 1
 <img src ="https://github.com/BNU-550/asp-razor-movies-LpSymons/blob/master2/Screenshots/Home.png"/>
-##ScreenShot 2
+## ScreenShot 2
 <img src ="https://github.com/BNU-550/asp-razor-movies-LpSymons/blob/master2/Screenshots/IndexMovie.png"/>
-##ScreenShot 2
+## ScreenShot 2
 <img src ="https://github.com/BNU-550/asp-razor-movies-LpSymons/blob/master2/Screenshots/AddMovie.png"/>
 
 
@@ -43,14 +43,14 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-##Code Link
+## Code Link
 (https://github.com/BNU-550/asp-mvc-movies-LpSymons/tree/master)
 
-##ScreenShot 1
+## ScreenShot 1
 <img src ="https://github.com/BNU-550/asp-mvc-movies-LpSymons/blob/master/Screenshots/Home.png"/>
-##ScreenShot 2
+## ScreenShot 2
 <img src ="https://github.com/BNU-550/asp-mvc-movies-LpSymons/blob/master/Screenshots/MovieList.png"/>
-##ScreenShot 2
+## ScreenShot 2
 <img src ="https://github.com/BNU-550/asp-mvc-movies-LpSymons/blob/master/Screenshots/createmovie.png"/>
 
 ## Task 3 Razor Pages Contoso (10 marks)
@@ -69,25 +69,25 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-##Code Link
+## Code Link
 (https://github.com/BNU-550/asp-razor-contoso-LpSymons/tree/master)
 
-##ScreenShot 1
+## ScreenShot 1
 <img src ="https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/master/ASP-RAZORCONTOSO/Screenshots/home.png"/>
 
-##ScreenShot 2
+## ScreenShot 2
 <img src ="https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/master/ASP-RAZORCONTOSO/Screenshots/students.png"/>
 
-##ScreenShot 3
+## ScreenShot 3
 <img src ="https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/master/ASP-RAZORCONTOSO/Screenshots/edity.png"/>
 
-##ScreenShot 4
+## ScreenShot 4
 <img src ="https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/master/ASP-RAZORCONTOSO/Screenshots/details.png"/>
 
-##ScreenShot 5
+## ScreenShot 5
 <img src ="https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/master/ASP-RAZORCONTOSO/Screenshots/database.png"/>
 
-##ScreenShot 6
+## ScreenShot 6
 <img src ="https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/master/ASP-RAZORCONTOSO/Screenshots/detailsc%23.png"/>
 
 
@@ -107,25 +107,25 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-##Code Link
+## Code Link
 (https://github.com/BNU-550/asp-mvc-contoso-LpSymons/tree/master)
 
-##ScreenShot 1
+## ScreenShot 1
 <img src ="https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/home.png"/>
 
-##ScreenShot 2
+## ScreenShot 2
 <img src ="https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/student%20details.png"/>
 
-##ScreenShot 3
+## ScreenShot 3
 <img src ="https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/students.png"/>
 
-##ScreenShot 4
+## ScreenShot 4
 <img src ="https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/database.png"/>
 
-##ScreenShot 5
+## ScreenShot 5
 <img src ="https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/controller.png"/>
 
-##ScreenShot 6
+## ScreenShot 6
 <img src ="https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/create.png"/>
 
 ## Question 5 (1 mark)
