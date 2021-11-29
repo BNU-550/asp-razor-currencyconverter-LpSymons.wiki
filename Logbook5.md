@@ -23,4 +23,5 @@ Complex data model:
 -	Seed the database with new data, create a new migration and apply it using the “Drop and Re-create database” approach
 
 
-[INSERT SCREENSHOTS FOR EACH POINT ABOVE]
+## Database Dropped 
+![Database Drop](https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/DatabaseUpdates/ASP-RAZORCONTOSO/Screenshots/DropDatabase.png)
