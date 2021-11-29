@@ -25,3 +25,7 @@ Complex data model:
 
 ## Database Dropped 
 ![Database Drop](https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/DatabaseUpdates/ASP-RAZORCONTOSO/Screenshots/DropDatabase.png)
+## Initial Migration 
+![Database Migration](https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/DatabaseUpdates/ASP-RAZORCONTOSO/Screenshots/DataMigrations.png)
+## Remove Ensure Created
+![Database Ensure Created](https://github.com/BNU-550/asp-razor-contoso-LpSymons/blob/DatabaseUpdates/ASP-RAZORCONTOSO/Screenshots/DataMigrations.png)
