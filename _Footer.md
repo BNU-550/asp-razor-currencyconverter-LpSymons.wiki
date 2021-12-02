@@ -1,2 +1,2 @@
-# Logbook for CO550 
+# Logbooks for CO550 
 ## By Louis Symons
