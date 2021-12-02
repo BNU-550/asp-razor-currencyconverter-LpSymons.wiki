@@ -23,8 +23,10 @@ Screenshot your code and working UI where appropriate
 <img src ="https://github.com/BNU-550/asp-razor-movies-LpSymons/blob/master2/Screenshots/Home.png"/>
 ## ScreenShot 2
 <img src ="https://github.com/BNU-550/asp-razor-movies-LpSymons/blob/master2/Screenshots/IndexMovie.png"/>
-## ScreenShot 2
+## ScreenShot 3
 <img src ="https://github.com/BNU-550/asp-razor-movies-LpSymons/blob/master2/Screenshots/AddMovie.png"/>
+## ScreenShot 4
+<img src ="https://github.com/BNU-550/asp-razor-movies-LpSymons/blob/master2/ASP-Razor-Movies/Screenshots/models.png"/>
 
 
  
