@@ -52,8 +52,11 @@ Screenshot your code and working UI where appropriate
 <img src ="https://github.com/BNU-550/asp-mvc-movies-LpSymons/blob/master/Screenshots/Home.png"/>
 ## ScreenShot 2
 <img src ="https://github.com/BNU-550/asp-mvc-movies-LpSymons/blob/master/Screenshots/MovieList.png"/>
-## ScreenShot 2
+## ScreenShot 3
 <img src ="https://github.com/BNU-550/asp-mvc-movies-LpSymons/blob/master/Screenshots/createmovie.png"/>
+## ScreenShot 4
+<img src ="https://github.com/BNU-550/asp-mvc-movies-LpSymons/blob/master/Screenshots/models.png"/>
+
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
