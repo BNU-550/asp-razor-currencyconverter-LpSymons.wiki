@@ -55,3 +55,6 @@ Provide evidence for the following in the form of screenshots:
 ![Paging](https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/NextPaging.png "Paging")
 ### Statistics
 ![Paging](https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/StudentStats.png "Stats")
+### Code Screenshots
+![Code](https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/SortCode.png "Stats")
+![Code](https://github.com/BNU-550/asp-mvc-contoso-LpSymons/blob/master/ASP-MVC-Contoso/Screenshots/SortCode2.png "Stats")
